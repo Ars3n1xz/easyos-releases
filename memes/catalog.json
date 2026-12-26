@@ -1,0 +1,8 @@
+{
+  "schema": 1,
+  "photos": [
+    {"id":"just-one-fix","title":"Один быстрый фикс"},
+    {"id":"wifi-again","title":"Ожидание сети"},
+    {"id":"version-done","title":"Готовая сборка"}
+  ]
+}

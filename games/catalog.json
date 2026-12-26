@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "games": [
+    {"id":"dino-run","revision":1,"app":{"kind":"runner","title":"Дино-раннер","body":"Перепрыгивай через кактусы и побей свой рекорд.","options":[],"answer":0,"goal":2}},
+    {"id":"lights","revision":1,"app":{"kind":"lights","title":"Огоньки","body":"Погаси все огоньки. Каждая кнопка переключает соседей.","options":[],"answer":0,"goal":1}},
+    {"id":"echo","revision":1,"app":{"kind":"memory","title":"Эхо","body":"Запомни порядок цветов и повтори его за восемь раундов.","options":[],"answer":0,"goal":8}},
+    {"id":"slide","revision":1,"app":{"kind":"slide","title":"Пятнашки 3x3","body":"Расставь числа от 1 до 8 по порядку.","options":[],"answer":0,"goal":1}},
+    {"id":"orbit","revision":1,"app":{"kind":"orbit","title":"Орбита","body":"Лови зелёные спутники, пока не закончится время.","options":[],"answer":0,"goal":1}},
+    {"id":"signal","revision":1,"app":{"kind":"reaction","title":"Сигнал","body":"Нажми, как только загорится зелёный сигнал.","options":[],"answer":0,"goal":1}},
+    {"id":"ranger","revision":1,"app":{"kind":"ranger","title":"Дальномер","body":"Угадай число от 1 до 9, пользуясь подсказками.","options":[],"answer":0,"goal":1}},
+    {"id":"grid","revision":1,"app":{"kind":"grid","title":"Крестики-нолики","body":"Два игрока по очереди ставят знак в свободную клетку.","options":[],"answer":0,"goal":1}},
+    {"id":"dice","revision":1,"app":{"kind":"dice","title":"Кубики","body":"Брось два кубика и посмотри их сумму.","options":[],"answer":0,"goal":1}},
+    {"id":"focus","revision":1,"app":{"kind":"focus","title":"Фокус","body":"Таймер на 25 минут работы и 5 минут отдыха.","options":[],"answer":0,"goal":1}}
+  ]
+}
