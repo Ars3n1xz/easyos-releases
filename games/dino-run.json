@@ -1,0 +1,12 @@
+{
+  "id": "dino-run",
+  "revision": 1,
+  "app": {
+    "kind": "runner",
+    "title": "Дино-раннер",
+    "body": "Перепрыгивай через кактусы и побей свой рекорд.",
+    "options": [],
+    "answer": 0,
+    "goal": 2
+  }
+}

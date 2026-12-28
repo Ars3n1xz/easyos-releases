@@ -1,0 +1,12 @@
+{
+  "id": "dice",
+  "revision": 1,
+  "app": {
+    "kind": "dice",
+    "title": "Кубики",
+    "body": "Брось два кубика и посмотри их сумму.",
+    "options": [],
+    "answer": 0,
+    "goal": 1
+  }
+}

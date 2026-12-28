@@ -1,0 +1,12 @@
+{
+  "id": "signal",
+  "revision": 1,
+  "app": {
+    "kind": "reaction",
+    "title": "Сигнал",
+    "body": "Нажми, как только загорится зелёный сигнал.",
+    "options": [],
+    "answer": 0,
+    "goal": 1
+  }
+}

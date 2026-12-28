@@ -1,0 +1,12 @@
+{
+  "id": "slide",
+  "revision": 1,
+  "app": {
+    "kind": "slide",
+    "title": "Пятнашки 3x3",
+    "body": "Расставь числа от 1 до 8 по порядку.",
+    "options": [],
+    "answer": 0,
+    "goal": 1
+  }
+}

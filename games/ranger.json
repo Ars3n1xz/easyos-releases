@@ -1,0 +1,12 @@
+{
+  "id": "ranger",
+  "revision": 1,
+  "app": {
+    "kind": "ranger",
+    "title": "Дальномер",
+    "body": "Угадай число от 1 до 9, пользуясь подсказками.",
+    "options": [],
+    "answer": 0,
+    "goal": 1
+  }
+}

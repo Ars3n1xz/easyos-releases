@@ -1,0 +1,12 @@
+{
+  "id": "focus",
+  "revision": 1,
+  "app": {
+    "kind": "focus",
+    "title": "Фокус",
+    "body": "Таймер на 25 минут работы и 5 минут отдыха.",
+    "options": [],
+    "answer": 0,
+    "goal": 1
+  }
+}
